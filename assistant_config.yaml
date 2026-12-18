@@ -1,0 +1,13 @@
+# NuShop Shopping Assistant configuration
+# Editing this file takes effect immediately on the next request (no code change required).
+# Facts (returned SKUs, prices, stock, and policy citations) are invariant to persona/verbosity/language.
+
+persona: warm_helpful          # warm_helpful | brisk_minimal | formal_concise
+language: en                   # en | hi | hinglish
+verbosity: normal              # detailed | normal | terse
+max_results: 10                # default pagination page size (10 per page)
+max_history_messages: 3        # maximum number of conversation turns retained in the UI
+currency: INR
+currency_symbol: "₹"
+show_reasoning: true           # expose UNDERSTOOD AS parsed constraints to the shopper
+show_relaxed_alternatives: true # when 0 exact matches exist, show clearly-labeled relaxed alternatives

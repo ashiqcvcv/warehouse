@@ -1,0 +1,20 @@
+{
+  "name": "nushop-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NuShop Shopping Assistant Node.js API & Data Processing Backend",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "process:catalog": "node scripts/processCatalog.js",
+    "process:help": "node scripts/processHelpCenter.js"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "16.4.7",
+    "express": "4.21.2",
+    "js-yaml": "4.1.0",
+    "openai": "4.77.3"
+  }
+}
