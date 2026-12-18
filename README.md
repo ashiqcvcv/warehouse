@@ -1,6 +1,6 @@
-# NuShop Shopping Assistant
+# Nushoper Shopping Assistant
 
-A Node.js + React shopping assistant for NuShop that enforces **zero constraint violations** on variant-level product search and **strict citation + honest abstention** on Help Centre policy questions.
+A Node.js + React shopping assistant for Nushoper that enforces **zero constraint violations** on variant-level product search and **strict citation + honest abstention** on Help Centre policy questions.
 
 - **Runtime:** Node.js `>= 18` (tested on Node `v20+`)
 - **Pinned dependencies:** `backend/package-lock.json` and `frontend/package-lock.json`
@@ -116,7 +116,7 @@ Running `npm run eval` executes an independent ground-truth enumerator directly 
 │       ├── middleware/            # intentClassifierMiddleware.js (help | product | unknown)
 │       ├── tools/                 # productCatalogTool.js & helpCenterTool.js
 │       └── services/              # messageService.js (facts + wording orchestration)
-├── frontend/                      # React + Vite UI matching the NuShop assistant mockups
+├── frontend/                      # React + Vite UI matching the Nushoper assistant mockups
 └── eval/
     └── runEval.js                 # Ground-truth enumeration & multi-metric evaluation script
 ```
